@@ -1,0 +1,5 @@
+[
+  {"id": "capital-france", "prompt": "What is the capital of France?", "expected": "Paris", "tags": ["geography"]},
+  {"id": "capital-japan", "prompt": "What is the capital of Japan?", "expected": "Tokyo", "tags": ["geography"]},
+  {"id": "unknown", "prompt": "What is the airspeed of a swallow?", "expected": "I do not know.", "tags": ["refusal"]}
+]
